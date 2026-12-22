@@ -27,7 +27,7 @@ export const TrackComplaint: React.FC = () => {
         if (!queryId) return;
         try {
             const response = await axios.post(
-                "http://localhost:5678/webhook-test/track-status",
+                "http://localhost:5678/webhook/track-status",
                 {
                     complaint_id: queryId
                 }
@@ -77,7 +77,7 @@ export const TrackComplaint: React.FC = () => {
     if (!ticket) return;
 
     await axios.post(
-        "http://localhost:5678/webhook-test/feedback",
+        "http://localhost:5678/webhook/feedback",
         {
             complaint_id: ticket.id,
             rating,
