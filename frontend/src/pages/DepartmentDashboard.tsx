@@ -41,7 +41,7 @@ export const DepartmentDashboard: React.FC = () => {
     setLoading(true);
     try {
       const response = await axios.post(
-      "http://localhost:5678/webhook-test/get-department",
+      "http://localhost:5678/webhook/get-department",
       {
           params:{
               department:activeDepartment
@@ -78,7 +78,7 @@ export const DepartmentDashboard: React.FC = () => {
     try {
 
       const response = await axios.post(
-        "http://localhost:5678/webhook-test/update-status",
+        "http://localhost:5678/webhook/update-status",
         {
           complaint_id: id,
           status: nextStatus,
