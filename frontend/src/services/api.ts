@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:5678/webhook-test",
+  baseURL: "http://localhost:5678/webhook",
   timeout: 60000,
 });
 
