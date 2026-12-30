@@ -2,7 +2,12 @@
 
 
 
-<img width="1917" height="1077" alt="complaint_track" src="https://github.com/user-attachments/assets/9d86f822-89de-45e6-b1cf-3bad36bd6c12" /><img width="1917" height="1077" alt="ai_civic_pic" src="https://github.com/user-attachments/assets/d5435f1b-2491-46a6-a15c-95bd6835ecec" /># 🚀 AI Civic Intelligence Multi-Agent System
+
+
+<img width="1917" height="1077" alt="complaint_track" src="https://github.com/user-attachments/assets/9d86f822-89de-45e6-b1cf-3bad36bd6c12" />
+
+
+<img width="1917" height="1077" alt="ai_civic_pic" src="https://github.com/user-attachments/assets/d5435f1b-2491-46a6-a15c-95bd6835ecec" /># 🚀 AI Civic Intelligence Multi-Agent System
 
 > An AI-powered Smart City complaint management platform that automates the complete municipal complaint lifecycle using Machine Learning, FastAPI, Groq AI, and n8n workflow automation.
 
